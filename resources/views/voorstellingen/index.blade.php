@@ -7,9 +7,11 @@
         @foreach($voorstellingen as $voorstelling)
             <div>
                 <h2>
-                    <a href="/voorstellingen/{{ $voorstelling->id }}">{{ $voorstelling->titel }}</a>
+                    {{ $voorstelling->titel }}
                 </h2>
-                <p>{{ $voorstelling->genre->genre }}</p>
+                <p>
+                    <a href="/voorstellingen/{{ $voorstelling->id }}">{{ $voorstelling->genre->genre }}</a>
+                </p>
                 <p>prijs: €{{ $voorstelling->ticketprijs }}</p>
             </div>
         @endforeach

@@ -9,3 +9,4 @@ Route::get('/', function () {
 });
 
 Route::get('/voorstellingen', [VoorstellingController::class, 'index']);
+Route::get('/voorstellingen/{voorsteling}', [VoorstellingController::class, 'show']);
