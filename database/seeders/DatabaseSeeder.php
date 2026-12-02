@@ -25,6 +25,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             GenresSeeder::class,
             VoorstellingenSeeder::class,
+            SpeeldatumsSeeder::class,
         ]);
 }
     }

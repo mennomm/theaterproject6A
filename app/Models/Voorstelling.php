@@ -14,4 +14,9 @@ class Voorstelling extends Model
 {
     return $this->belongsTo(Genre::class);
 }
+
+public function speeldatums()
+{
+    return $this->hasMany(Speeldatum::class);
+}
 }
