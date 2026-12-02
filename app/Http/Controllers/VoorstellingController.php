@@ -15,7 +15,7 @@ class VoorstellingController extends Controller
 
     public function show(Voorstelling $voorstelling) 
     {
-        $voorstelling->load('speeldatums');
+        $voorstelling->load(['genre', 'speeldatums']);
 
         return view('voorstellingen.show', compact('voorstelling'));
     }

@@ -1,10 +1,14 @@
 <x-layout title="Voorstelling detail">
-        <p><strong>Naam:</strong> {{ $voorstelling->titel }}</p>
-        <p><strong>Beschrijving:</strong> {{ $voorstelling->beschrijving }}</p>
-        <p><strong>genre:</strong> {{ $voorstelling->genre->genre }}</p>
-        <p><strong>genre:</strong> {{ $speeldatums->datum }}</p>
+    <h1>{{ $voorstelling->titel }}</h1>
+    <p><strong>Beschrijving:</strong> {{ $voorstelling->beschrijving }}</p>
+    <p><strong>Genre:</strong> {{ $voorstelling->genre->genre }}</p>
 
-
+    <h2>Speeldatums</h2>
+    @forelse ($voorstelling->speeldatums as $speeldatum)
+        <p>{{ $speeldatum->datum }} om {{ $speeldatum->begintijd }}</p>
+    @empty
+        <p>Er zijn nog geen speeldatums bekend.</p>
+    @endforelse
 
     <a href="/voorstellingen">Terug naar alle voorstellingen</a>
 </x-layout>
