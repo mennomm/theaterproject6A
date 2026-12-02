@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('voorstellingen', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('genre_id')
+                ->constrained()
+                ->cascadeOnDelete();
             $table->string('titel');
             $table->string('maker1');
             $table->string('maker2');

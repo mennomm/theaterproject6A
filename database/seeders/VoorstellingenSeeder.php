@@ -14,6 +14,7 @@ class VoorstellingenSeeder extends Seeder
     {
          Voorstelling::insert([
             [
+                'genre_id' => 2,
                 'titel' => 'Romeo en Julia',
                 'maker1' => 'William Shakespeare',
                 'maker2' => 'Jan de Vries',
@@ -25,6 +26,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 4,
                 'titel' => 'De Kleine Prins',
                 'maker1' => 'Antoine de Saint-Exupery',
                 'maker2' => 'Lisa Bakker',
@@ -36,6 +38,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 2,
                 'titel' => 'Hamlet',
                 'maker1' => 'William Shakespeare',
                 'maker2' => 'Pieter Jansen',
@@ -47,6 +50,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 4,
                 'titel' => 'Alice in Wonderland',
                 'maker1' => 'Lewis Carroll',
                 'maker2' => 'Sophie Visser',
@@ -58,6 +62,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 3,
                 'titel' => 'De Vliegende Hollander',
                 'maker1' => 'Richard Wagner',
                 'maker2' => 'Mark de Boer',
@@ -69,6 +74,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 4,
                 'titel' => 'Sneeuwwitje',
                 'maker1' => 'Gebroeders Grimm',
                 'maker2' => 'Emma Peters',
@@ -80,10 +86,11 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 1,
                 'titel' => 'De Laatste Dans',
                 'maker1' => 'Thomas Willems',
                 'maker2' => 'Nina Smit',
-                'beschrijving' => 'Een emotioneel verhaal over liefde en afscheid.',
+                'beschrijving' => 'Een humoristische voorstelling over liefde en afscheid.',
                 'duur_minuten' => 100,
                 'minimumleeftijd' => 14,
                 'ticketprijs' => 22,
@@ -91,10 +98,11 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 5,
                 'titel' => 'Peter Pan',
                 'maker1' => 'J.M. Barrie',
                 'maker2' => 'Laura Mulder',
-                'beschrijving' => 'Een avontuurlijk verhaal over een jongen die nooit volwassen wordt.',
+                'beschrijving' => 'Een avontuurlijke dansvoorstelling over een jongen die nooit volwassen wordt.',
                 'duur_minuten' => 85,
                 'minimumleeftijd' => 6,
                 'ticketprijs' => 18,
@@ -102,10 +110,11 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 5,
                 'titel' => 'De Notenkraker',
                 'maker1' => 'Pjotr Tsjaikovski',
                 'maker2' => 'David Bos',
-                'beschrijving' => 'Een magisch kerstverhaal vol muziek en dans.',
+                'beschrijving' => 'Een magisch balletverhaal vol muziek en dans.',
                 'duur_minuten' => 110,
                 'minimumleeftijd' => 6,
                 'ticketprijs' => 28,
@@ -113,6 +122,7 @@ class VoorstellingenSeeder extends Seeder
                 'updated_at' => now(),
             ],
             [
+                'genre_id' => 1,
                 'titel' => 'Nacht in het Museum',
                 'maker1' => 'Sanne Dekker',
                 'maker2' => 'Tom Meijer',
