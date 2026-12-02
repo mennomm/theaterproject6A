@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('speeldatums', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('voorstelling_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('voorstelling_id')->constrained('voorstellingen')->cascadeOnDelete();
             $table->date('datum');
             $table->time('begintijd');
             $table->boolean('uitverkocht');
@@ -26,6 +26,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('speeldatum');
+        Schema::dropIfExists('speeldatums');
     }
 };
