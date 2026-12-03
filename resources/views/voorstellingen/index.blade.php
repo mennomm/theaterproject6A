@@ -10,7 +10,7 @@
                     {{ $voorstelling->titel }}
                 </h2>
                 <p>
-                    <a href="/voorstellingen/{{ $voorstelling->id }}">{{ $voorstelling->genre->genre }}</a>
+                    grenre: <a href="/voorstellingen/{{ $voorstelling->id }}">{{ $voorstelling->genre->genre }}</a>
                 </p>
                 <p>prijs: €{{ $voorstelling->ticketprijs }}</p>
             </div>

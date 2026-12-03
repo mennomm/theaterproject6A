@@ -9,6 +9,10 @@
     @empty
         <p>Er zijn nog geen speeldatums bekend.</p>
     @endforelse
-
+ @if($speeldatum->uitverkocht == 1)
+        <p>uitverkocht</p>
+    @else
+        <p>beschikbaar</p>
+    @endif
     <a href="/voorstellingen">Terug naar alle voorstellingen</a>
 </x-layout>
