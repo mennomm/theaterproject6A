@@ -10,17 +10,17 @@
                placeholder="Zoek op naam..."
                value="{{ request('zoek') }}">
     </div>
-    <div class="col-md-4">
-        <select name="voorstellingen" class="form-select">
-            <option value="">-- Alle voorstellingen --</option>
-            @foreach($voorstellingen as $voorstelling)
-                <option value="{{ $voorstelling->id }}"
-                        {{ request('voorstellingen') == $voorstelling->id ? 'selected' : '' }}>
-                    {{ $voorstelling->titel }}
-                </option>
-            @endforeach
-        </select>
-    </div>
+   <div class="col-md-4">
+    <select name="genre" class="form-select">
+        <option value="">-- Alle genres --</option>
+        @foreach ($genres as $genre)
+            <option value="{{ $genre->id }}"
+                {{ request('genre') == $genre->id ? 'selected' : '' }}>
+                {{ $genre->genre }}
+            </option>
+        @endforeach
+    </select>
+</div>
     <div class="col-md-3">
         <button type="submit" class="btn btn-primary w-100">Zoeken</button>
     </div>
