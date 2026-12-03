@@ -9,9 +9,6 @@
                 <h2>
                    <a href="/genres/{{ $genre->id }}">{{ $genre->genre }}</a>
                 </h2>
-                <p>
-                    grenre: <a href="/genres/{{ $genre->id }}">{{ $genre->genre }}</a>
-                </p>
             </div>
         @endforeach
     @endif

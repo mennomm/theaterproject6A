@@ -2,8 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\VoorstellingController;
-use App\Models\Voorstelling;
-use App\Models\Genre;
+use App\Http\Controllers\GenreController;
+
 
 Route::get('/', function () {
     return view('welcome');
