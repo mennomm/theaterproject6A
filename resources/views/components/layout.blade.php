@@ -13,6 +13,7 @@
         <nav>
             <a href="/">Home</a>
             <a href="/voorstellingen">voorstellingen</a>
+            <a href="/genres">genres</a>
         </nav>
         <hr>
     </header>
